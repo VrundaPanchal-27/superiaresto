@@ -22,7 +22,7 @@
 
 // export default About;
 
-import useReveal from "../hooks/useReveal";
+import useReveal from "../Hooks/useReveal";
 
 const STATS = [
   { value: "6", label: "Kitchens" },

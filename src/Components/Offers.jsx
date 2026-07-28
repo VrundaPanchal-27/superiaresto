@@ -1,22 +1,4 @@
-// function Offers() {
-//   return (
-//     <section
-//       id="offers"
-//       className="bg-orange-500 text-white py-20 text-center"
-//     >
-//       <h2 className="text-5xl font-bold">
-//         Buy 1 Get 1 Free 🍕
-//       </h2>
-
-//       <p className="mt-4 text-xl">
-//         Available This Weekend Only
-//       </p>
-//     </section>
-//   );
-// }
-
-// export default Offers;
-import useReveal from "../hooks/useReveal";
+import useReveal from "../Hooks/useReveal";
 
 const OFFERS = [
   {

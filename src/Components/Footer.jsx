@@ -1,13 +1,3 @@
-// function Footer() {
-//   return (
-//     <footer className="bg-black text-white py-5 text-center">
-//       © 2026 FoodHub. All Rights Reserved.
-//     </footer>
-//   );
-// }
-
-// export default Footer;
-
 const CUISINES = ["Italian", "Indian", "Chinese", "Continental", "Mexican", "Thai"];
 
 export default function Footer() {

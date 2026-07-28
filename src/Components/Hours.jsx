@@ -1,24 +1,4 @@
-// function Hours() {
-//   return (
-//     <section className="py-20 text-center">
-
-//       <h2 className="text-4xl font-bold mb-6">
-//         Opening Hours
-//       </h2>
-
-//       <p>Monday - Sunday</p>
-
-//       <p className="font-semibold">
-//         10:00 AM - 11:00 PM
-//       </p>
-
-//     </section>
-//   );
-// }
-
-// export default Hours;
-
-import useReveal from "../hooks/useReveal";
+import useReveal from "../Hooks/useReveal";
 
 const HOURS = [
   { day: "Monday – Thursday", time: "12:00 PM – 11:00 PM" },

@@ -1,6 +1,6 @@
 import { Formik, Form, Field, ErrorMessage } from "formik";
 import * as Yup from "yup";
-import useReveal from "../hooks/useReveal";
+import useReveal from "../Hooks/useReveal";
 
 const validationSchema = Yup.object({
   name: Yup.string()
