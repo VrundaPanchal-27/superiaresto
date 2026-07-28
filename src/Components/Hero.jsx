@@ -1,4 +1,5 @@
 import { useState } from "react";
+import herodish from "../assets/hero-dish.jpg"
 
 export default function Hero() {
   const [imgOk, setImgOk] = useState(true);
@@ -71,7 +72,7 @@ export default function Hero() {
           >
             {imgOk ? (
               <img
-                src="/src/assets/hero-dish.jpg"
+                src={herodish}
                 alt="Signature dish at Superia Resto"
                 onError={() => setImgOk(false)}
                 className="h-full w-full rounded-full border border-paper-dim/15 object-cover"
