@@ -1,11 +1,11 @@
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import About from "./components/About";
-import Menu from "./components/Menu";
-import Offers from "./components/Offers";
-import Hours from "./components/Hours";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
+import Navbar from "./Components/Navbar";
+import Hero from "./Components/Hero";
+import About from "./Components/About";
+import Menu from "./Components/Menu";
+import Offers from "./Components/Offers";
+import Hours from "./Components/Hours";
+import Contact from "./Components/Contact";
+import Footer from "./Components/Footer";
 
 function App() {
   return (
